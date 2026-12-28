@@ -116,9 +116,12 @@
   }
   .card .link{
     font-size:13px;font-weight:700;letter-spacing:.04em;text-decoration:none;white-space:nowrap;
-    color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:3px;align-self:flex-start;margin-top:6px;
+    color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:3px;
   }
   .card .link:hover{color:var(--gold)}
+  .card-links{display:flex;flex-wrap:wrap;gap:22px;margin-top:6px}
+  .card .link-quiet{color:var(--muted);border-bottom-color:var(--line)}
+  .card .link-quiet:hover{color:var(--navy);border-bottom-color:var(--gold)}
   /* ---------- experience ---------- */
   .timeline{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
   .timeline li{position:relative;padding:0 0 38px 30px}
@@ -243,16 +246,18 @@
             <h3>HCIA-AI Study Assistant</h3>
             <p>
               A retrieval-augmented study assistant built over lecture PDFs. It indexes the
-              slides, answers in four modes (slides only, web, model knowledge, or all three
-              side by side), and cites the exact slide behind every claim, with a viewer to
-              open it. Beyond answering, it generates summaries, a glossary, formula sheets,
+              slides, answers in five modes (slides only, web, model knowledge, or any mix of
+              the three), and cites the exact slide behind every claim, with a viewer to open it. Beyond answering, it generates summaries, a glossary, formula sheets,
               practice questions and exam-mode reports from the same index.
             </p>
             <ul class="tags">
               <li>Python</li><li>Streamlit</li><li>RAG</li><li>ChromaDB</li><li>LLM APIs</li>
             </ul>
           </div>
-          <a class="link" href="https://github.com/youssif-h2005/HCIA-AI-Study-Assistant">View repository</a>
+          <div class="card-links">
+            <a class="link" href="https://hcia-ai-study-assistant-bnjr4krss9dayf2jktd973.streamlit.app/">Open live demo</a>
+            <a class="link link-quiet" href="https://github.com/youssif-h2005/HCIA-AI-Study-Assistant">View repository</a>
+          </div>
         </article>
 
         <article class="card">
