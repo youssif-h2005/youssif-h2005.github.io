@@ -235,11 +235,33 @@
       <p class="eyebrow">Selected projects</p>
       <h2>Things I have built</h2>
       <p class="section-intro">
-        Two projects that show how I work end to end: one takes raw transactions through
-        a warehouse, the other makes a pile of lecture slides answerable.
+        Three projects that show how I work end to end: one recognises activity from WiFi
+        signals without a camera, one makes a pile of lecture slides answerable, and one
+        takes raw transactions through a warehouse.
       </p>
 
       <div class="cards">
+
+        <article class="card">
+          <div>
+            <h3>RoomPulse</h3>
+            <p>
+              Activity recognition from WiFi channel state information: sitting, standing,
+              walking and lying from a single ESP32-S3 link, with no camera and no wearable.
+              Five classifiers under grouped 5-fold cross-validation on the recording id, best
+              0.92 accuracy, then a decision layer that only answers when five consecutive
+              windows agree, which takes it to 0.975 on the decisions it does make while
+              abstaining on 15.6% of the windows.
+            </p>
+            <ul class="tags">
+              <li>Python</li><li>scikit-learn</li><li>ESP32-S3</li><li>WiFi CSI</li><li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="card-links">
+            <a class="link" href="https://youssif-h2005.github.io/RoomPulse/">Open live app</a>
+            <a class="link link-quiet" href="https://github.com/youssif-h2005/RoomPulse">View repository</a>
+          </div>
+        </article>
 
         <article class="card">
           <div>
